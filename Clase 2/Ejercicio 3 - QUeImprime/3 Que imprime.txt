@@ -1,0 +1,28 @@
+A)
+	Ej03QueImprimeA:
+
+	1)saludo1==saludo2 : False ,porque == compara si las dos 	variables apuntan al mismo objeto en memoria. En este caso, 	saludo1 y saludo2 son objetos diferentes, aunque tengan el 	mismo 	valor.
+	2)saludo1!=saludo2 : True,porque apuntan a distintos objetos en 	memoria
+	3)saludo1.equals(saludo2) : Aquí utilizamos .equals(), que 	compara el contenido de los 	objetos.
+	saludo1 y saludo2 contienen exactamente el mismo texto 	("hola"), 	por lo que .equals() devuelve true si el 	contenido es igual.
+
+	Ej03QueImprimeB:
+	1)System.out.println(p2.toString()); imprime:
+	Mi nombre es Julio Toledo , mi DNI es 22433516 y tengo 52 años.
+	Se imprime el objeto p1 y luego el objeto p2. Ambos objetos 	ahora contienen los mismos valores porque ambos hacen 	referencia al mismo objeto.
+
+	2)idem al 1)
+	
+
+	3)True,Como p1 y p2 apuntan al mismo objeto después de la 	asignación p1 = p2, el resultado de p1 == p2 es true.
+
+B)La asignación p1 = p2; no copia el objeto, simplemente hace que ambas variables (p1 y p2) apunten al mismo objeto en memoria. Cualquier cambio hecho a través de una referencia afecta a la otra.
+
+C)== y != compara referencias (es decir, si apuntan al mismo objeto en memoria).
+No compara el contenido de los objetos.
+Para comparar contenido, debe usarse el método .equals()
+
+D)Cuando se utiliza .equals() en un String (como saludo1.equals(saludo2)):
+
+Retorna true si el contenido (las secuencias de caracteres) de ambos Strings es idéntico.
+No importa si son distintos objetos, siempre que el contenido sea igual.		

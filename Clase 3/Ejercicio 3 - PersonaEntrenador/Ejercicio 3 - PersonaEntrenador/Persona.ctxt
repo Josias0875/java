@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Persona
+comment0.text=\ Modifique\ la\ clase\ Persona\ (del\ ejercicio\ 2\ de\ la\ clase\ 2)\ para\ representar\ entrenadores\ de\r\n\ un\ club\ de\ f\u00FAtbol.\ Un\ entrenador\ se\ caracteriza\ por\ su\ nombre,\ sueldo\ b\u00E1sico\ y\ la\ cantidad\ de\r\n\ campeonatos\ ganados.\r\n\ \u25AA\ Definam\u00E9todospara\ obtener/modificar\ el\ valor\ de\ cada\ atributo.\r\n\ \u25AA\ Defina\ el\ m\u00E9todo\ calcularSueldoACobrar\ que\ calcula\ y\ devuelve\ el\ sueldo\ a\ cobrar\ por\ el\r\n\ entrenador.\ El\ sueldo\ se\ compone\ del\ sueldo\ b\u00E1sico,\ al\ cual\ se\ le\ adiciona\ un\ plus\ por\r\n\ campeonatos\ ganados\ (5000\ pesos\ si\ ha\ ganado\ entre\ 1\ y\ 4\ campeonatos;\ 30.000\ pesos\ si\r\n\ ha\ ganado\ entre\ 5\ y\ 10\ campeonatos;\ 50.000\ pesos\ si\ ha\ ganado\ m\u00E1s\ de\ 10\ campeonatos).\r\n
+comment1.params=
+comment1.target=Persona()
+comment2.params=suNombre\ suSueldo\ cantCampeonatos
+comment2.target=Persona(java.lang.String,\ double,\ int)
+comment3.params=suSueldo
+comment3.target=void\ setSueldo(double)
+comment4.params=cantCampeonatos
+comment4.target=void\ setCampeonatos(int)
+comment5.params=suNombre
+comment5.target=void\ setNombre(java.lang.String)
+comment6.params=
+comment6.target=java.lang.String\ getNombre()
+comment7.params=
+comment7.target=double\ getSueldo()
+comment8.params=
+comment8.target=int\ getCampeonatos()
+comment9.params=
+comment9.target=java.lang.String\ tosString()
+numComments=10

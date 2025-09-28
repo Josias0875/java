@@ -1,0 +1,77 @@
+import java.util.Scanner;
+
+/**a) Implemente un programa que cargue un vector con los 325 partidos disputados en la
+
+superliga 2018/2019.*/
+
+public class ejercicio4{
+
+    public static void main(String[] args){
+
+        Scanner in = new Scanner(System.in);
+
+        Partido []Partidos=new Partido[325];
+
+        
+
+        int i;
+
+        String local,visitante;
+
+        int golesLocal,golesVisitante;
+
+        for(i=0;i<325;i++){
+
+            Partidos[i]= new Partido();
+
+        }
+
+        System.out.println("Ingrese los 325 partidos de la superliga 2018/2019");
+
+        for(i=0;i<325;i++){
+
+            System.out.println("Ingrese el nombre del equipo Local: ");
+
+            local = in.next();
+
+            in.nextLine();
+
+            
+
+            System.out.println("Ingrese los goles del equipo Local: ");
+
+            golesLocal = in.nextInt();
+
+            
+
+            
+
+            System.out.println("Ingrese el nombre del equipo Visitante: ");
+
+            visitante = in.next();
+
+            in.nextLine();
+
+            
+
+            System.out.println("Ingrese los goles del equipo Visitante: ");
+
+            golesVisitante = in.nextInt();
+
+            
+
+            Partidos[i].setLocal(local);
+
+            Partidos[i].setVisitante(visitante);
+
+            Partidos[i].setGolesLocal(golesLocal);
+
+            Partidos[i].setGolesVisitante(golesVisitante);
+
+            
+
+        }
+
+    }
+
+}

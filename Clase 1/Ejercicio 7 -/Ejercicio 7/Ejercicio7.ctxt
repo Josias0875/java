@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Ejercicio7
+comment0.text=7-\ Escriba\ un\ programa\ que\ simule\ el\ ingreso\ de\ personas\ a\ un\ banco.\ Cada\ persona\r\nque\ ingresa\ indica\ la\ operaci\u00F3n\ que\ desea\ realizar\ (0\:\ \u201Ccobro\ de\ cheque\u201D\r\n\ 1\:\ \u201Cdep\u00F3sito/extracci\u00F3n\ en\ cuenta\u201D\ 2\:\ \u201Cpago\ de\ impuestos\ o\ servicios\u201D\ \r\n\ 3\:\ \u201Ccobro\ de\ jubilaci\u00F3n\u201D\ 4\:\u201Ccobro\ de\ planes\u201D).\ \r\nLa\ recepci\u00F3n\ de\ personas\ culmina\ cuando\ un\ empleado\ ingresa\ la\ operaci\u00F3n\ 999\ \r\n(cierre\ del\ banco).\ Informar\ la\ cantidad\ de\ personas\ atendidas\ por\ cada\r\noperaci\u00F3n\ y\ la\ operaci\u00F3n\ m\u00E1s\ solicitada.
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
